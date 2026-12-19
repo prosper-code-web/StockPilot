@@ -28,3 +28,6 @@ This is a single-browser prototype. Data is stored in the browser's LocalStorage
 
 ## Accounting note
 The current reports calculate revenue, product cost, gross profit and estimated net profit from recorded data. They do not yet account for refunds, taxes, payment processing fees, inventory valuation methods, or unpaid-credit reconciliation.
+
+## Purchase flow validation
+The purchase form validates that quantity is a positive whole number and unit cost is a valid non-negative number. A purchase marked **Received** increases product stock and records a stock movement; a purchase marked **Pending** is saved without changing stock.
